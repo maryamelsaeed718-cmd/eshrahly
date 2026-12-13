@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<title>امسح كود الدرس</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="logo">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="4" fill="#21b6f0"/><rect x="10" y="14" width="28" height="16" rx="2" fill="#0b1020"/><path d="M20 18l7 4-7 4z" fill="#5fe0ff"/><path d="M16 38h16" stroke="#21b6f0" stroke-width="4" stroke-linecap="round"/></svg>
+    <span id="appName">—</span>
+  </div>
+  <span class="tag" id="schoolName">—</span>
+</header>
+
+<main>
+  <h1 id="headline">—</h1>
+  <p class="sub" id="headlineEn">—</p>
+  <p class="subject" id="subject">—</p>
+
+  <div id="poster" class="poster" aria-live="polite"></div>
+
+  <div class="actions">
+    <button id="scanBtn" type="button" class="btn primary">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span id="scanBtnText">—</span>
+    </button>
+    <button id="qrBtn" type="button" class="btn" id="qrBtn">—</button>
+  </div>
+
+  <p id="hint" class="hint">—</p>
+</main>
+
+<div id="player" class="overlay" hidden>
+  <div class="player-head">
+    <strong id="playerTitle">—</strong>
+    <button id="closePlayer" type="button" class="icon-btn" aria-label="إغلاق">✕</button>
+  </div>
+  <video id="video" playsinline controls preload="metadata"></video>
+  <p class="player-note" id="playerNote">—</p>
+</div>
+
+<div id="scanner" class="overlay dark" hidden>
+  <div class="player-head">
+    <strong>وجّه الكاميرا ناحية كود الدرس</strong>
+    <button id="closeScanner" type="button" class="icon-btn" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="cam-wrap">
+    <video id="cam" playsinline muted></video>
+    <div class="reticle"></div>
+  </div>
+  <p id="scanMsg" class="player-note">بيدور على كود…</p>
+</div>
+
+<div id="qrSheet" class="overlay light" hidden>
+  <div class="player-head">
+    <strong>أكواد الدروس</strong>
+    <button id="closeQr" type="button" class="icon-btn" aria-label="إغلاق">✕</button>
+  </div>
+  <p class="player-note">اطبعها وحطها على كتب المدرسة أو على السبورة الذكية. كل كود بيفتح درسـه على طول من كاميرا الموبايل.</p>
+  <div id="qrGrid" class="qr-grid"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
